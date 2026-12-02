@@ -1,0 +1,116 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "LLM inference in C/C++",
+   "icon_sha256": "7de258c35dbf27609ff0e8546c612e6feb3321afb9190444e08b44255e601818",
+   "language": "C++",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "llama.cpp",
+   "topics": [
+    "cpp",
+    "ggml",
+    "inference",
+    "llm"
+   ],
+   "type": "fork",
+   "visibility": "public"
+  },
+  "missing": [
+   "file:docs/images/card.svg",
+   "generation:docs/images/banner.png",
+   "record:docs/images/card.svg",
+   "staged:docs/images/banner.png"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "e97894ef2147b5eedaa5a577be03ffa0602dfa3efaf029619c9a41072c9b0fcc"
+   },
+   "docs/images/banner.png": {
+    "sha256": "c6ea2060742f7ffd7f5d2656cbf8f1989a8d1c4df287240f577c38446b793969"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 58110,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      70.1,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "C++"
+    },
+    {
+     "box": [
+      602.1,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      694.2,
+      243.0,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "e79458cd740a9d8bf223dfc3159dfba9d5c7d1c615fc2f066819701d71ddf6f3",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1225149991,
+   "scale": 1,
+   "sha256": "c6ea2060742f7ffd7f5d2656cbf8f1989a8d1c4df287240f577c38446b793969",
+   "staged_description": {
+    "live_description_sha256": "ef409f05bd5431fa9108c006de94d3dd8178f6e3e935b6e3e6dff38939bcc971",
+    "sha256": "84ba0dc1631bb502523ab8d0ea6dff3e9f24d17a7f96d3252259cd917961adf9",
+    "text": "Fork of ggml-org/llama.cpp with local changes."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "dc010759b5e13f94bb95ba1fab53fe1a69600c18cfbc4aa3f31a0317a00dbad8",
+  "first_run_at": "2026-11-30T15:11:11Z",
+  "last_changed_at": "2026-11-30T15:11:11Z",
+  "last_run_at": "2026-11-30T15:11:11Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/llama.cpp",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
